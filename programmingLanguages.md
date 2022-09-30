@@ -15,7 +15,7 @@
   - zsh
   - R 
 
--Database Languages
+- Database Languages
   - SQL 
 
 - Web design languages
