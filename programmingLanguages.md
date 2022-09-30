@@ -2,10 +2,10 @@
 
 - Compiled (performance) programming
 $emsp;- C/C++
-- JAVA
-- Fortran
-- Cuda 
-- C# 
+ - JAVA
+ - Fortran
+ - Cuda 
+ - C# 
 
  
 - Lua 
