@@ -8,18 +8,18 @@
   - C# 
 
 - Interpreted (scripted) programming  
- - Lua 
- - Python 
- - Julia
- - bash
- - zsh
- - R 
+  - Lua 
+  - Python 
+  - Julia
+  - bash
+  - zsh
+  - R 
 -Database Languages
-- SQL 
+ - SQL 
 
 - Web design languages
-- CSS
-- Javascript
-- HTML
-- Markdown
+ - CSS
+ - Javascript
+ - HTML
+ - Markdown
 
