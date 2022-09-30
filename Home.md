@@ -1,7 +1,8 @@
 # Welcome to the TEALS2 wiki!
 
+Here's the [Towerers High School](https://www.towershs.dekalb.k12.ga.us/) homepage!
 ### Navigation
-- [Programming Languages](programmingLanguages)
+*[Programming Languages](programmingLanguages)
 
 *[What I Want to Learn from IST](want2Learn)
 
