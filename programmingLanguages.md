@@ -19,8 +19,8 @@
  - SQL 
 
 - Web design languages
- - CSS
- - Javascript
- - HTML
- - Markdown
+  - CSS
+  - Javascript
+  - HTML
+  - Markdown
 
