@@ -1,4 +1,4 @@
-# Here are some of the programming languages that we've discussed:
+# Here are some of the programming languages/formatting that we've discussed:
 
 - Compiled (performance) Programming
   - C/C++
@@ -6,6 +6,7 @@
   - Fortran
   - Cuda 
   - C# 
+  - Dart
 
 - Interpreted (scripted) programming  
   - Lua 
