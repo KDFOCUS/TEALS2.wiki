@@ -16,7 +16,7 @@
   - R 
 
 -Database Languages
- - SQL 
+  - SQL 
 
 - Web design languages
   - CSS
