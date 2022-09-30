@@ -1,23 +1,25 @@
 # Here are some of the programming languages that we've discussed:
 
 - Compiled (performance) Programming
- - C/C++
- - JAVA
- - Fortran
- - Cuda 
- - C# 
+  - C/C++
+  - JAVA
+  - Fortran
+  - Cuda 
+  - C# 
 
- 
-- Lua 
-- HTML
-- CSS
-- Python 
-
+- Interpreted (scripted) programming  
+ - Lua 
+ - Python 
+ - Julia
+ - bash
+ - zsh
+ - R 
+-Database Languages
 - SQL 
-- Julia
 
+- Web design languages
+- CSS
 - Javascript
+- HTML
+- Markdown
 
-- bash
-- zsh
-- R 
